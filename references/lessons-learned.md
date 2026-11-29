@@ -372,6 +372,8 @@ Nutzer-Feedback (Originalwortlaut): „Leonie story direkter, sehr langweilig. L
 
 - Lina Spiegel-Selfie (Nutzer, 29.11.2026: „der Text unnötig bei Lina“): Dritter Fall in Folge, in dem der Nutzer den Text streicht (`still warm`, `i'm dripping in here`, `the mirror's showing u more than i am`). Lehre (alle Models): Text nur, wenn er etwas leistet, das der Sticker nicht kann. Muss der Blick auf ein Detail gelenkt werden, gehört dieser Hinweis **in den Sticker** (`wanna see the mirror view without my thong?`), nicht in einen Extra-Text. Im Zweifel nur Sticker.
 
+- Lina Spiegel-Selfie (Nutzer, 29.11.2026: „auf dem Bild ist nur ass … warum bei Lina kein bend over, ergibt kein Sinn oder?“): Zwei eigene Fehler. (1) `boobs up front or ass in the mirror` vorgeschlagen, obwohl vorne nur Gesicht, Schulter und Träger zu sehen sind – Linas USP darf nicht behauptet werden, wenn das Bild ihn nicht zeigt. (2) „bend over“ mit dem Argument „erst muss der Tanga weg“ und „Kopie von Leni“ abgelehnt. Lehre (alle Models): Zeigt ein Bild nur den Po, ist die stärkste Steigerung die **Pose** (vornübergebeugt), nicht das Ausziehen – der Tanga kann im PPV fallen. Überschneidung mit einer anderen Creatorin über eigene Formulierung und Posting-Abstand lösen, nicht über eine schwächere Idee (3f).
+
 ## 4. Variation vor dem Entwurf prüfen, nicht danach
 
 - Archiv der Creatorin auf Format **und Pointe** prüfen. Beispiel: „one tiny clasp holding these two together“ wiederholte LIN-002 („barely holding this look together“).

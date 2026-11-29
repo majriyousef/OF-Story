@@ -104,7 +104,8 @@ Pflicht vor jeder neuen Story: Die letzten **3 Storys derselben Creatorin** prü
 ### Lina
 | Story | Mechanik | Format |
 |---|---|---|
-| Upload 63: Gesichts-Selfie mit nassen Locken, dunkelgrüner BH; Spiegel dahinter zeigt sie von hinten im schwarzen Tanga – nur `wanna see the mirror view without my thong? 🍑` (offen; Nutzer: „der Text unnötig“ – vorher Text `the mirror's showing u more than i am 🙈` + `wanna see that view without my thong?`) | REVEAL | Q-Sticker |
+| Upload 63: Gesichts-Selfie mit nassen Locken; Spiegel dahinter zeigt sie von hinten im schwarzen Tanga (vorne keine Brüste sichtbar) – `wanna see what the mirror shows when i bend over? 🍑` (offen; Nutzer: „auf dem Bild ist nur ass … warum kein bend over?“) | REVEAL/FANTASIE | Q-Sticker |
+| Upload 63: `wanna see the mirror view without my thong? 🍑` (ersetzt: Ausziehen schwächer als Pose) · Vorschlag `boobs up front or ass in the mirror…` (falsch: vorne sind keine Brüste zu sehen) | REVEAL | Q-Sticker |
 | LIN-008 Upload 59: Sauna, winziger schwarzer Glanz-Bikini – nur `wanna join me in the sauna? bikini's optional 😉` (Team-Feedback via Nutzer: „ohne dripping, Question-Sticker mit Sauna, fragen ob er Lust hätte zu kommen“; vorher `i'm dripping in here` + `can u help me out of this bikini?` / `wanna come sweat with me?`) | JOIN | Q-Sticker |
 | Nasses weißes Top draußen (Neustart, Vorversionen und LIN-007 gelöscht) – `it's way too hot out here... had to cool off somehow` + `want my boobs out of this wet top?` (offen) | CONFESS/REVEAL | Text + Sticker |
 | Lack-BH Selfie – aktuell `this bra is doing the bare minimum for my boobs... should i just let them out for u?` (offen) | REVEAL | Q-Sticker |
