@@ -115,7 +115,8 @@ Pflicht vor jeder neuen Story: Die letzten **3 Storys derselben Creatorin** prü
 ### Lina
 | Story | Mechanik | Format |
 |---|---|---|
-| Upload 63: Gesichts-Selfie; Spiegel zeigt sie von hinten im schwarzen Tanga – `be honest, do u want my ass without the thong or spread for u? 🍑` (offen; Nutzer: „Trigger ist nicht da und nicht mehrere Männer ansprechen“) | CHOICE/REVEAL | Q-Sticker |
+| Upload 63: Gesichts-Selfie; Spiegel zeigt sie von hinten im schwarzen Tanga – `do u want my ass without this thong? 🍑` (offen; Nutzer: „welches ist besser mit Trigger: would my ass look better… oder do u want my ass without the thong“) | REVEAL | Q-Sticker |
+| Upload 63: `be honest, do u want my ass without the thong or spread for u? 🍑` (ersetzt: länger; einfache Wunschfrage stärker) | CHOICE/REVEAL | Q-Sticker |
 | Upload 63: Text `honest answers get a pic without the thong` + `be honest... what do u think of my ass?` (verworfen: kein Trigger, spricht die Masse an) | CHAT/DM-REWARD | Text + Sticker |
 | Upload 63: `would my ass look better without this thong? 🍑` (ersetzt durch Meinungs-Frage + Belohnung) | REVEAL/CHAT | Q-Sticker |
 | Upload 63: `want that mirror to show u everything? 🍑` (ersetzt) | REVEAL | Q-Sticker |
