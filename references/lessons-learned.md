@@ -378,6 +378,8 @@ Nutzer-Feedback (Originalwortlaut): „Leonie story direkter, sehr langweilig. L
 
 - Sarah Esszimmer (Nutzer, 29.11.2026: „Sarah noch langweilig, weil die trägt ja noch was … ist komplett egal, wenn sich was wiederholt, ich will immer das stärkste und beste Ergebnis“): (1) Eine Pose allein (`bent over this table`) reicht nicht, wenn sie noch angezogen ist – das stärkste Bild im Kopf kombiniert Pose **und** das Fehlende (`in nothing but my stockings`). Sichtbare heiße Details (Strümpfe) dürfen dabei bleiben. (2) **Wiederholung ist zweitrangig:** Immer die stärkste Version liefern; Überschneidungen mit anderen Storys höchstens als Posting-Hinweis nennen, nie als Grund für eine schwächere Formulierung (verschärft 3f).
 
+- Leni Werkstatt (Nutzer, 29.11.2026: „gut, aber sehr random – einfach: hab dein Auto repariert, als Belohnung auf der Motorhaube, checkst du? Sex“): `ur car's ready... want me to move my hand?` verband Szene und Produkt nur lose (Auto fertig → Hand weg ergibt keine Logik). Lehre: Die Szene muss die Handlung **begründen** – sie hat sein Auto repariert, also will sie ihre Belohnung, und zwar Sex auf der Motorhaube. Rolle, Ort und Trigger hängen dann zusammen.
+
 ## 4. Variation vor dem Entwurf prüfen, nicht danach
 
 - Archiv der Creatorin auf Format **und Pointe** prüfen. Beispiel: „one tiny clasp holding these two together“ wiederholte LIN-002 („barely holding this look together“).
