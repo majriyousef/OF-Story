@@ -78,7 +78,8 @@ Pflicht vor jeder neuen Story: Die letzten **3 Storys derselben Creatorin** prü
 ### Sarah
 | Story | Mechanik | Format |
 |---|---|---|
-| Upload 65: Rückansicht, mintfarbenes Teil (eher Body), weiße Strümpfe, Esszimmer mit Glastisch – `bend me over this table like this, or naked? 🩵` (offen; Nutzer: „Sarah auch noch langweilig“) | CHOICE/FANTASIE | Q-Sticker | – Neu-Analyse 5 Ansätze (grab or spank / will you come and take this off me / stockings on or off while you're behind me / how many spanks before… / see this ass with nothing on): keiner stärker, Version bleibt
+| Upload 65: Rückansicht, mintfarbenes Teil (eher Body), weiße Strümpfe, Esszimmer mit Glastisch – `undress me and bend me over this table? 🩵` (offen; Nutzer: „or naked sehr random“) | FANTASIE/JOIN | Q-Sticker |
+| Upload 65: `bend me over this table like this, or naked? 🩵` (ersetzt: „or naked“ wirkt angehängt) | CHOICE/FANTASIE | Q-Sticker |
 | Upload 65: `do you want me bent over this table in nothing but my stockings? 🩵` (ersetzt: passiv, keine Rolle für ihn, „langweilig“) | FANTASIE/REVEAL | Q-Sticker |
 | Upload 65: `do you want me bent over this table? 🩵` (ersetzt: Pose ohne Ausziehen, sie trägt noch etwas) | FANTASIE | Q-Sticker |
 | Upload 65: `do you want my thong off before you grab my ass? 🩵` (ersetzt: Kleidungsstück wohl ein Body, nicht sicher „thong“; Pose-Steigerung stärker) | FANTASIE/REVEAL | Q-Sticker |
