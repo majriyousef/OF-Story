@@ -34,7 +34,7 @@ Pflicht vor jeder neuen Story: Die letzten **3 Storys derselben Creatorin** prü
 | Upload 68: Werkstatt nackt vor offener Motorhaube, Hand vor der Pussy – `should i spread my legs on the hood for u? 😏` (offen; Nutzer-Idee „spread my legs auf Motorhaube für dich“; `on ur car` verworfen: „ur random, muss etwas besser“) | REVEAL/FANTASIE | Q-Sticker |
 | Upload 68: `fixed ur car... wanna take me on the hood as a thank u? 😏` (ersetzt: Sex-Fantasie ohne konkretes Produkt, länger) | ROLEPLAY/FANTASIE | Q-Sticker |
 | Upload 68: `fixed ur car... do i get my reward on the hood? 😏` (ersetzt: Trigger nur angedeutet, „my reward“ holprig, er äußert keinen Wunsch) | ROLEPLAY | Q-Sticker |
-| Upload 67: schwarzes durchsichtiges Netz-Spitzenkleid mit Cut-out überm Dekolleté, Finger auf den Nippeln, goldener Halsreif – `my hands or this dress... which one goes first? 🖤` (offen) | CHOICE/REVEAL | Q-Sticker |
+| Upload 67: schwarzes durchsichtiges Netz-Spitzenkleid, Finger auf den Nippeln – `my hands or this dress... which one goes first? 🖤` (raus, Nutzer: „Netzkleid-Story raus“) | CHOICE/REVEAL | Q-Sticker |
 | LEN-009 Spiegel nackt von hinten, Esszimmer (Upload 54) – gepostet: `wanna see how i bend over in front of this mirror? 👀` (André-Vorschlag „bend over“; ersetzte `nobody's here to grab my ass…` + `wanna see what else needs grabbing?`) | REVEAL | Q-Sticker |
 | LEN-008 Upload 60: Bauchlage nackt, Wäschestück am Gesicht – nur `wanna see where my panties just were? 🍑` (freigegeben; Text `still warm` entfernt: „check ich nicht“) – **Prüfung 23.11.: Wäschestück wirkt im Zoom eher wie ein BH (gepolsterte Körbchen, Unterbrustband mit Logo); falls bestätigt → `wanna see where my bra just was? 🫣`** | REVEAL | Q-Sticker |
 | Spiegel nackt von hinten, Esszimmer, Hand am eigenen Po – `nobody's here to grab my ass so i'm doing it myself` + `wanna see what else needs grabbing?` (offen) | JOIN/REVEAL | Text + Sticker |
@@ -78,7 +78,7 @@ Pflicht vor jeder neuen Story: Die letzten **3 Storys derselben Creatorin** prü
 ### Sarah
 | Story | Mechanik | Format |
 |---|---|---|
-| Upload 65: Rückansicht, mintfarbenes Teil (eher Body), weiße Strümpfe, Esszimmer mit Glastisch – `bend me over this table like this, or naked? 🩵` (offen; Nutzer: „Sarah auch noch langweilig“) | CHOICE/FANTASIE | Q-Sticker |
+| Upload 65: Rückansicht, mintfarbenes Teil (eher Body), weiße Strümpfe, Esszimmer mit Glastisch – `bend me over this table like this, or naked? 🩵` (offen; Nutzer: „Sarah auch noch langweilig“) | CHOICE/FANTASIE | Q-Sticker | – Neu-Analyse 5 Ansätze (grab or spank / will you come and take this off me / stockings on or off while you're behind me / how many spanks before… / see this ass with nothing on): keiner stärker, Version bleibt
 | Upload 65: `do you want me bent over this table in nothing but my stockings? 🩵` (ersetzt: passiv, keine Rolle für ihn, „langweilig“) | FANTASIE/REVEAL | Q-Sticker |
 | Upload 65: `do you want me bent over this table? 🩵` (ersetzt: Pose ohne Ausziehen, sie trägt noch etwas) | FANTASIE | Q-Sticker |
 | Upload 65: `do you want my thong off before you grab my ass? 🩵` (ersetzt: Kleidungsstück wohl ein Body, nicht sicher „thong“; Pose-Steigerung stärker) | FANTASIE/REVEAL | Q-Sticker |
@@ -113,7 +113,8 @@ Pflicht vor jeder neuen Story: Die letzten **3 Storys derselben Creatorin** prü
 ### Lina
 | Story | Mechanik | Format |
 |---|---|---|
-| Upload 63: Gesichts-Selfie mit nassen Locken; Spiegel dahinter zeigt sie von hinten im schwarzen Tanga (vorne keine Brüste sichtbar) – `wanna see what the mirror shows when i bend over? 🍑` (offen; Nutzer: „auf dem Bild ist nur ass … warum kein bend over?“) | REVEAL/FANTASIE | Q-Sticker |
+| Upload 63: Gesichts-Selfie mit nassen Locken; Spiegel dahinter zeigt sie von hinten im schwarzen Tanga – `want that mirror to show u everything? 🍑` (offen; Nutzer: „Lina muss anders, ohne Thong die Story, bloß besser“) | REVEAL/FANTASIE | Q-Sticker |
+| Upload 63: `wanna see what the mirror shows when i bend over? 🍑` (ersetzt: Nutzer will die Ohne-Tanga-Richtung) | REVEAL | Q-Sticker |
 | Upload 63: `wanna see the mirror view without my thong? 🍑` (ersetzt: Ausziehen schwächer als Pose) · Vorschlag `boobs up front or ass in the mirror…` (falsch: vorne sind keine Brüste zu sehen) | REVEAL | Q-Sticker |
 | LIN-008 Upload 59: Sauna, winziger schwarzer Glanz-Bikini – nur `wanna join me in the sauna? bikini's optional 😉` (Team-Feedback via Nutzer: „ohne dripping, Question-Sticker mit Sauna, fragen ob er Lust hätte zu kommen“; vorher `i'm dripping in here` + `can u help me out of this bikini?` / `wanna come sweat with me?`) | JOIN | Q-Sticker |
 | Nasses weißes Top draußen (Neustart, Vorversionen und LIN-007 gelöscht) – `it's way too hot out here... had to cool off somehow` + `want my boobs out of this wet top?` (offen) | CONFESS/REVEAL | Text + Sticker |
