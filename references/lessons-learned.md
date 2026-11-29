@@ -380,6 +380,8 @@ Nutzer-Feedback (Originalwortlaut): „Leonie story direkter, sehr langweilig. L
 
 - Leni Werkstatt (Nutzer, 29.11.2026: „gut, aber sehr random – einfach: hab dein Auto repariert, als Belohnung auf der Motorhaube, checkst du? Sex“): `ur car's ready... want me to move my hand?` verband Szene und Produkt nur lose (Auto fertig → Hand weg ergibt keine Logik). Lehre: Die Szene muss die Handlung **begründen** – sie hat sein Auto repariert, also will sie ihre Belohnung, und zwar Sex auf der Motorhaube. Rolle, Ort und Trigger hängen dann zusammen.
 
+- Lina Spiegel (Nutzer, 29.11.2026: „der Trigger ist nicht da und nicht mehrere Männer ansprechen“ zu `honest answers get a pic without the thong` + `be honest... what do u think of my ass?`): (1) Belohnungs-Texte im Plural (`honest answers`, `best answer`, `whoever`) sprechen die Masse an und zerstören die Nähe – immer **ein** Mann, `u`. (2) Eine Meinungsfrage (`what do u think of my ass?`) ist kein Trigger. Regel (alle Models): Auch bei Meinungs-/Belohnungs-Ideen das Heiße im Satz behalten (`be honest, do u want my ass without the thong or spread for u?`) und persönlich bleiben.
+
 ## 4. Variation vor dem Entwurf prüfen, nicht danach
 
 - Archiv der Creatorin auf Format **und Pointe** prüfen. Beispiel: „one tiny clasp holding these two together“ wiederholte LIN-002 („barely holding this look together“).
