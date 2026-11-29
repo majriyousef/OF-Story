@@ -78,7 +78,7 @@ Pflicht vor jeder neuen Story: Die letzten **3 Storys derselben Creatorin** prü
 ### Sarah
 | Story | Mechanik | Format |
 |---|---|---|
-| Upload 65: Rückansicht, mintfarbenes Teil (eher Body), weiße Strümpfe, Esszimmer mit Glastisch – `bend me over this table, with or without my lingerie? 🩵` (offen; Nutzer: „with or without dazu mit bend me, dann prime“) | CHOICE/FANTASIE | Q-Sticker |
+| Upload 65: Rückansicht, mintfarbenes Teil (eher Body), weiße Strümpfe, Esszimmer mit Glastisch – `would you bend me over this table, with or without my lingerie? 🩵` (offen; Nutzer: „noch would you bend me?“; vorher ohne „would you“) | CHOICE/FANTASIE | Q-Sticker |
 | Upload 65: `undress me and bend me over this table? 🩵` (ersetzt) | FANTASIE/JOIN | Q-Sticker |
 | Upload 65: `bend me over this table like this, or naked? 🩵` (ersetzt: „or naked“ wirkt angehängt) | CHOICE/FANTASIE | Q-Sticker |
 | Upload 65: `do you want me bent over this table in nothing but my stockings? 🩵` (ersetzt: passiv, keine Rolle für ihn, „langweilig“) | FANTASIE/REVEAL | Q-Sticker |
