@@ -115,7 +115,8 @@ Pflicht vor jeder neuen Story: Die letzten **3 Storys derselben Creatorin** prü
 ### Lina
 | Story | Mechanik | Format |
 |---|---|---|
-| Upload 63: Gesichts-Selfie; Spiegel zeigt sie von hinten im schwarzen Tanga – `do u want my ass without this thong or do u prefer my boobs? 🍑` (offen; Nutzer-Formulierung „eher so“, nur u/you vereinheitlicht) | CHOICE | Q-Sticker |
+| Upload 63: Gesichts-Selfie; Spiegel zeigt sie von hinten im schwarzen Tanga – `do u want my ass without this thong? 🍑` (aktuell; Brust-Option nach Analyse verworfen: im Bild keine Brüste, zweite Option ohne Bildbezug wirkt zufällig) | REVEAL | Q-Sticker |
+| Upload 63: `do u want my ass without this thong or do u prefer my boobs? 🍑` (verworfen) | CHOICE | Q-Sticker |
 | Upload 63: `which do u want first, my ass without this thong or my boobs? 🍑` (ersetzt durch Nutzer-Formulierung) | CHOICE | Q-Sticker |
 | Upload 63: `do u want my ass without this thong? 🍑` (ergänzt um Brust-Option) | REVEAL | Q-Sticker |
 | Upload 63: `be honest, do u want my ass without the thong or spread for u? 🍑` (ersetzt: länger; einfache Wunschfrage stärker) | CHOICE/REVEAL | Q-Sticker |

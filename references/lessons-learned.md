@@ -382,6 +382,8 @@ Nutzer-Feedback (Originalwortlaut): „Leonie story direkter, sehr langweilig. L
 
 - Lina Spiegel (Nutzer, 29.11.2026: „der Trigger ist nicht da und nicht mehrere Männer ansprechen“ zu `honest answers get a pic without the thong` + `be honest... what do u think of my ass?`): (1) Belohnungs-Texte im Plural (`honest answers`, `best answer`, `whoever`) sprechen die Masse an und zerstören die Nähe – immer **ein** Mann, `u`. (2) Eine Meinungsfrage (`what do u think of my ass?`) ist kein Trigger. Regel (alle Models): Auch bei Meinungs-/Belohnungs-Ideen das Heiße im Satz behalten (`be honest, do u want my ass without the thong or spread for u?`) und persönlich bleiben.
 
+- Lina Spiegel (29.11.2026, Analyse auf Nutzerfrage „ergibt das überhaupt Sinn?“): Eine zweite Wahl-Option ohne Bildbezug (`or do u prefer my boobs?`, obwohl im Bild nur der Po zu sehen ist) wirkt zufällig wie `or naked` bei Sarah, macht aus einer Wunschfrage eine Geschmacksfrage (`prefer`) und schwächt das eigentliche Produkt. Regel (alle Models): Entweder-oder nur mit Optionen, die beide im Bild angelegt sind; Linas USP ohne Bildbezug gehört in den Chatter-Upsell.
+
 ## 4. Variation vor dem Entwurf prüfen, nicht danach
 
 - Archiv der Creatorin auf Format **und Pointe** prüfen. Beispiel: „one tiny clasp holding these two together“ wiederholte LIN-002 („barely holding this look together“).
