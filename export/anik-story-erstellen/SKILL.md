@@ -149,6 +149,7 @@ Mindestens zwei komplette Runden „analysiere nochmal nach Schwachstellen“ se
 - **Trigger** = ein Sex-/Körperbezug, der ohne Vorstimmung wirkt – ausgesprochen ohne derbe Verben (`naked`, `my ass`, `no panties`, `take me`, `my boobs are out`) **oder** so eindeutig angedeutet, dass das Bild sofort im Kopf entsteht (`should i let my knees fall open for u?` → er sieht Brüste **und** Pussy).
 - **Mit seiner Fantasie spielen** heißt: das Heißeste nicht aussprechen, aber der Satz selbst muss **sofort und direkt verständlich** sein und klar aufs Produkt zeigen. Rätsel-Texte (`still warm`), Rollen ohne Produkt (`gonna search me, officer?`) und Wahlfragen ohne Körper-/Nackt-Bezug (`open my robe slow or fast?`) sind zu indirekt.
 - Ein ergänztes Körperwort darf die Fantasie nicht **verengen** (Knie öffnen = alles sichtbar; `my boobs` daneben macht es kleiner).
+- Pose allein reicht nicht, wenn sie noch etwas trägt: Pose **und** das Fehlende kombinieren (`do you want me bent over this table in nothing but my stockings?`).
 - Ausziehen allein ist kein Trigger; Geste allein auch nicht. Krasser machen heißt: ihn näher in die Szene holen, nicht das Vokabular verschärfen.
 - Explizite Sex-Verben (`fuck me`) nur, wenn der Nutzer es ausdrücklich will. Bei Jenny keine expliziten Körperwörter wie `pussy`/`tits` – andeuten (🐱 ist als Euphemismus etabliert). Bei Sarah darf das Verdeckte benannt werden, wenn es direkt und verständlich bleibt.
 - Im Zweifel die einfachste direkte Wunschfrage: `do you want to see me without my robe?`.
@@ -185,6 +186,8 @@ Jeder Satz muss klingen, als hätte ihn eine Frau gerade getippt – nicht wie e
 - Kein Emoji doppelt im Batch; nicht dasselbe Emoji wie in den letzten Storys derselben Creatorin.
 
 ## 10. Variation und Batch
+
+- **Qualität vor Variation:** Immer die stärkste Version liefern – auch wenn sich Mechanik, Pose oder Satzbau wiederholen. Überschneidungen nur als Posting-Hinweis („nicht direkt hintereinander posten“), nie als Grund für eine schwächere Formulierung.
 
 - Höchstens 3 von 6 Storys als `Text + Question-Sticker`; nicht zweimal hintereinander dasselbe Format für dieselbe Creatorin, außer das Bild verlangt es bewusst.
 - Satzanfänge/CTAs nicht direkt wiederholen (`would you`, `should i … for u`, `tell me`, `could you handle`, `do you prefer`, mehrfach `want/wanna` hintereinander).

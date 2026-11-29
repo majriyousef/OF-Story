@@ -56,6 +56,7 @@ Sobald der Nutzer ein Bild schickt, wird **immer automatisch** `sops/07-auto-che
 - Keine generischen Fragen wie `what do you think?`, wenn das Bild eine konkretere Interaktion erlaubt.
 - Eine starke Story darf ohne Sticker veröffentlicht werden. Niemals einen leeren oder schwachen Sticker erzwingen.
 - `Text + Fragen-Sticker` ist nur eine mögliche Form und nicht das Standardformat.
+- Qualität vor Variation (Nutzer, 29.11.2026): Immer die stärkste Version liefern, auch wenn sich Mechanik, Pose oder Satzbau wiederholen; Überschneidungen nur als Posting-Hinweis nennen.
 - Form, Satzbau und CTA müssen über mehrere Storys sichtbar variieren. Wiederhole nicht ständig `would you`, `should i`, `tell me` oder `could you handle`.
 - Vom Nutzer bereits akzeptierte Satzteile bleiben erhalten. Bei `analysiere nochmal` wird nicht automatisch umgeschrieben; nur bei einem belegbaren Qualitätsgewinn ändern.
 - Wenn die bestehende Version nach erneuter Prüfung die beste bleibt, ausdrücklich sagen, dass nichts geändert wird.

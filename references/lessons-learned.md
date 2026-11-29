@@ -376,6 +376,8 @@ Nutzer-Feedback (Originalwortlaut): „Leonie story direkter, sehr langweilig. L
 
 - Jenny Handtuch (Nutzer, 29.11.2026: „nein, ohne kiss, direkt: soll ich Handtuch für dich fallen lassen-mäßig“): Die Kuss-Bedingung (`if i drop this towel, are u gonna kiss me back?`) hat die Frage vom Produkt weggelenkt. Lehre (alle Models): Gibt der Nutzer eine klare Richtung vor, die direkteste Umsetzung liefern, nicht eine verspielte Umleitung. Satzbau-Variation (`should i … for u` vermeiden) zählt weniger als Direktheit, wenn der Nutzer genau diese Form will.
 
+- Sarah Esszimmer (Nutzer, 29.11.2026: „Sarah noch langweilig, weil die trägt ja noch was … ist komplett egal, wenn sich was wiederholt, ich will immer das stärkste und beste Ergebnis“): (1) Eine Pose allein (`bent over this table`) reicht nicht, wenn sie noch angezogen ist – das stärkste Bild im Kopf kombiniert Pose **und** das Fehlende (`in nothing but my stockings`). Sichtbare heiße Details (Strümpfe) dürfen dabei bleiben. (2) **Wiederholung ist zweitrangig:** Immer die stärkste Version liefern; Überschneidungen mit anderen Storys höchstens als Posting-Hinweis nennen, nie als Grund für eine schwächere Formulierung (verschärft 3f).
+
 ## 4. Variation vor dem Entwurf prüfen, nicht danach
 
 - Archiv der Creatorin auf Format **und Pointe** prüfen. Beispiel: „one tiny clasp holding these two together“ wiederholte LIN-002 („barely holding this look together“).

@@ -76,7 +76,8 @@ Pflicht vor jeder neuen Story: Die letzten **3 Storys derselben Creatorin** prü
 ### Sarah
 | Story | Mechanik | Format |
 |---|---|---|
-| Upload 65: Rückansicht, Blick über die Schulter, mintfarbenes Teil (Nutzer: eher Body), weiße halterlose Spitzenstrümpfe, Esszimmer mit Glastisch – `do you want me bent over this table? 🩵` (offen; Nutzer: „zur Seite schieben, bend over oder ass spreizen – nimm das Stärkste“) | FANTASIE/REVEAL | Q-Sticker |
+| Upload 65: Rückansicht, mintfarbenes Teil (eher Body), weiße halterlose Spitzenstrümpfe, Esszimmer mit Glastisch – `do you want me bent over this table in nothing but my stockings? 🩵` (offen; Nutzer: „noch langweilig, weil sie ja noch was trägt … immer das Stärkste, Wiederholung egal“) | FANTASIE/REVEAL | Q-Sticker |
+| Upload 65: `do you want me bent over this table? 🩵` (ersetzt: Pose ohne Ausziehen, sie trägt noch etwas) | FANTASIE | Q-Sticker |
 | Upload 65: `do you want my thong off before you grab my ass? 🩵` (ersetzt: Kleidungsstück wohl ein Body, nicht sicher „thong“; Pose-Steigerung stärker) | FANTASIE/REVEAL | Q-Sticker |
 | Upload 61: Satin-Kimono geschlossen – `do you want to see me without my robe? 😏` (offen; `wanna see me without this robe?` → Nutzer: „mehr wie eine Frau, nicht wie ein Teenie-Girl“) | REVEAL | Q-Sticker |
 | Bett sitzend, rote Spitze, Hände auf den Brüsten (53.jpg / bearbeitet 56.jpg) – `my boobs feel so soft... should i take my hands away for u? 😏` (offen; Bauplan „Gefühl + Hände weg“ vom Nutzer gewählt; Nutzer: „for you und ohne rn“) | REVEAL/FANTASIE | Q-Sticker |
