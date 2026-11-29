@@ -115,7 +115,8 @@ Pflicht vor jeder neuen Story: Die letzten **3 Storys derselben Creatorin** prü
 ### Lina
 | Story | Mechanik | Format |
 |---|---|---|
-| Upload 63: Gesichts-Selfie mit nassen Locken; Spiegel zeigt sie von hinten im schwarzen Tanga – `would my ass look better without this thong? 🍑` (offen; Nutzer: „Ass ohne Thong am stärksten, dann was die davon halten als Frage, ihr Ass“) | REVEAL/CHAT | Q-Sticker |
+| Upload 63: Gesichts-Selfie; Spiegel zeigt sie von hinten im schwarzen Tanga – Text `honest answers get a pic without the thong 😏` + Q `be honest... what do u think of my ass? 🍑` (offen; Nutzer-Denkanstoß: Meinung zum Ass ehrlich, als Belohnung ohne Thong/gespreizt) | CHAT/DM-REWARD | Text + Sticker |
+| Upload 63: `would my ass look better without this thong? 🍑` (ersetzt durch Meinungs-Frage + Belohnung) | REVEAL/CHAT | Q-Sticker |
 | Upload 63: `want that mirror to show u everything? 🍑` (ersetzt) | REVEAL | Q-Sticker |
 | Upload 63: `wanna see what the mirror shows when i bend over? 🍑` (ersetzt: Nutzer will die Ohne-Tanga-Richtung) | REVEAL | Q-Sticker |
 | Upload 63: `wanna see the mirror view without my thong? 🍑` (ersetzt: Ausziehen schwächer als Pose) · Vorschlag `boobs up front or ass in the mirror…` (falsch: vorne sind keine Brüste zu sehen) | REVEAL | Q-Sticker |
