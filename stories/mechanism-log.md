@@ -31,6 +31,7 @@ Pflicht vor jeder neuen Story: Die letzten **3 Storys derselben Creatorin** prü
 ### Leni
 | Story | Mechanik | Format |
 |---|---|---|
+| Upload 67: schwarzes durchsichtiges Netz-Spitzenkleid mit Cut-out überm Dekolleté, Finger auf den Nippeln, goldener Halsreif – `my hands or this dress... which one goes first? 🖤` (offen) | CHOICE/REVEAL | Q-Sticker |
 | LEN-009 Spiegel nackt von hinten, Esszimmer (Upload 54) – gepostet: `wanna see how i bend over in front of this mirror? 👀` (André-Vorschlag „bend over“; ersetzte `nobody's here to grab my ass…` + `wanna see what else needs grabbing?`) | REVEAL | Q-Sticker |
 | LEN-008 Upload 60: Bauchlage nackt, Wäschestück am Gesicht – nur `wanna see where my panties just were? 🍑` (freigegeben; Text `still warm` entfernt: „check ich nicht“) – **Prüfung 23.11.: Wäschestück wirkt im Zoom eher wie ein BH (gepolsterte Körbchen, Unterbrustband mit Logo); falls bestätigt → `wanna see where my bra just was? 🫣`** | REVEAL | Q-Sticker |
 | Spiegel nackt von hinten, Esszimmer, Hand am eigenen Po – `nobody's here to grab my ass so i'm doing it myself` + `wanna see what else needs grabbing?` (offen) | JOIN/REVEAL | Text + Sticker |
