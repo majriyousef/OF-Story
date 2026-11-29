@@ -31,7 +31,7 @@ Pflicht vor jeder neuen Story: Die letzten **3 Storys derselben Creatorin** prü
 ### Leni
 | Story | Mechanik | Format |
 |---|---|---|
-| Upload 68: Werkstatt nackt vor offener Motorhaube, Hand vor der Pussy – `should i spread my legs on ur car? 😏` (offen; Nutzer: „oder einfach spread my legs auf Motorhaube für dich?“ – „on ur car“ statt „on the hood“, weil die Haube offen ist) | REVEAL/FANTASIE | Q-Sticker |
+| Upload 68: Werkstatt nackt vor offener Motorhaube, Hand vor der Pussy – `should i spread my legs on the hood for u? 😏` (offen; Nutzer-Idee „spread my legs auf Motorhaube für dich“; `on ur car` verworfen: „ur random, muss etwas besser“) | REVEAL/FANTASIE | Q-Sticker |
 | Upload 68: `fixed ur car... wanna take me on the hood as a thank u? 😏` (ersetzt: Sex-Fantasie ohne konkretes Produkt, länger) | ROLEPLAY/FANTASIE | Q-Sticker |
 | Upload 68: `fixed ur car... do i get my reward on the hood? 😏` (ersetzt: Trigger nur angedeutet, „my reward“ holprig, er äußert keinen Wunsch) | ROLEPLAY | Q-Sticker |
 | Upload 67: schwarzes durchsichtiges Netz-Spitzenkleid mit Cut-out überm Dekolleté, Finger auf den Nippeln, goldener Halsreif – `my hands or this dress... which one goes first? 🖤` (offen) | CHOICE/REVEAL | Q-Sticker |
