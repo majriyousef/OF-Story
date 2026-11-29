@@ -28,6 +28,7 @@ Vorlagen sind **Qualitäts- und Stimmreferenz**, keine Textbausteine. Nicht wort
 | Jenny | Q: `should i move my panties to the side for u? 🫦` | Sie handelt, er entscheidet; Emoji passt zum offenen Mund. |
 | Jenny | T: `baby blue lace is cute and all... but i look even better without it 🩵` + Q: `want proof? 👀` | Kontrastfarbe + Behauptung + Beweis-Angebot. |
 | Leni | T: `do you like the angle? 😜` + T: `whoever messages me first gets this angle without the top 😘` | DM-Anreiz konkret und bildbezogen, ohne Zusatzanweisung einlösbar. |
+| Leni | Q: `wanna see how i bend over in front of this mirror? 👀` | André: direktes Pose-Versprechen schlägt clevere Bemerkung (`nobody's here to grab my ass…`). |
 | Leni | Q: `wanna see where my panties just were? 🍑` | Zeigt auf das Fehlende, ohne es auszusprechen (Kleidungsstück vorher sicher bestimmen!). |
 | Lina | Q: `wanna join me in the sauna? bikini's optional 😉` | Persönliche Einladung an einen Ort mit eigener Fantasie + kleiner Produkt-Hinweis. |
 | Leonie | Q: `can i leave my lipstick all over u? 💋` | Ihr Verlangen als Bitte; stärkstes Detail (rote Lippen) mit eindeutiger Folge für ihn. |

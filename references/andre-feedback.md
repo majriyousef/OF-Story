@@ -97,3 +97,11 @@ Konsequenz: Statt Ja/Nein eine Wahl, bei der beide Antworten heiß sind, weil di
 > mir fällt auch auf überall text und questionsticker gleichzeitig, kann man natürlich machen
 
 Konsequenz: Andrés Variationsregel aktiv anwenden – bei jeder neuen Story zuerst prüfen, ob nur Sticker oder nur Text stärker ist; Text + Sticker nicht als Standard.
+
+## Leni Spiegel nackt von hinten (über den Nutzer, 29.11.2026)
+
+> lina usp sind eigentlich boobs, machen aber mal ass – hat leni nicht auch so eine story, da meinte andre mal bend over oder so, leni war aber nackt
+
+Gepostete Leni-Story (Screenshot): Question-Sticker `wanna see how i bend over in front of this mirror? 👀` – ersetzte meinen Vorschlag `nobody's here to grab my ass so i'm doing it myself 🙈` + `wanna see what else needs grabbing? 👀`.
+Konsequenz: Bei Rückansicht vor dem Spiegel ist ein direktes Pose-Versprechen (`bend over in front of this mirror`) stärker als eine clevere Bemerkung: ein Satz, klares Produkt (die vornübergebeugte Ansicht), Fan äußert den Wunsch. Spiegel-/Po-Storys über Creatorinnen hinweg nicht kurz hintereinander posten.
+

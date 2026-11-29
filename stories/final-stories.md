@@ -272,6 +272,14 @@ Gespeichert ist pro Bild die letzte produktionsfähige Fassung aus dem gemeinsam
 - **Chatter-Hinweis:** Auf „yes“ das PPV von hinten, Beine leicht offen.
 - **Freigabe:** Nutzer („Question-Sticker sehr gut, Text entfernen“, 23.11.2026)
 
+### LEN-009 — Spiegel, nackt von hinten, Hand am Po
+
+- **Bild:** Upload 54 (Original-Dateiname fehlt; Esszimmer, großer Silberspiegel, Tageslicht)
+- **Question-Sticker:** `wanna see how i bend over in front of this mirror? 👀`
+- **Normaler Text:** keiner
+- **Chatter-Hinweis:** Auf „yes“ das PPV vornübergebeugt vor dem Spiegel.
+- **Freigabe:** gepostet (Screenshot vom Nutzer, 29.11.2026); Formulierung nach André („bend over“)
+
 ## Leonie
 
 ### LEO-001 — Perlen-BH
