@@ -370,6 +370,8 @@ Nutzer-Feedback (Originalwortlaut): „Leonie story direkter, sehr langweilig. L
 
 - Lina Sauna (Team-Feedback über den Nutzer, 27.11.2026: „würde eher fragen, ob er Lust hätte, in die Sauna zu kommen“ → „ne, denke er meint ohne dripping, sondern Question-Sticker mit Sauna“): Bei einem Ort mit starker eigener Fantasie (Sauna, Dusche, Pool) wirkt die direkte Einladung an den Ort stärker als ein Zustands-Text (`i'm dripping in here`). Den Ort im Sticker nennen, die Einladung persönlich halten und das Produkt als kleinen Zusatz andeuten (`bikini's optional`). Ich hatte die Rückmeldung zuerst als Zusatz zum alten Text gelesen – bei Feedback von Dritten prüfen, ob die ganze Story oder nur der Sticker gemeint ist.
 
+- Lina Spiegel-Selfie (Nutzer, 29.11.2026: „der Text unnötig bei Lina“): Dritter Fall in Folge, in dem der Nutzer den Text streicht (`still warm`, `i'm dripping in here`, `the mirror's showing u more than i am`). Lehre (alle Models): Text nur, wenn er etwas leistet, das der Sticker nicht kann. Muss der Blick auf ein Detail gelenkt werden, gehört dieser Hinweis **in den Sticker** (`wanna see the mirror view without my thong?`), nicht in einen Extra-Text. Im Zweifel nur Sticker.
+
 ## 4. Variation vor dem Entwurf prüfen, nicht danach
 
 - Archiv der Creatorin auf Format **und Pointe** prüfen. Beispiel: „one tiny clasp holding these two together“ wiederholte LIN-002 („barely holding this look together“).
