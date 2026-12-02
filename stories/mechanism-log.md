@@ -139,6 +139,7 @@ Pflicht vor jeder neuen Story: Die letzten **3 Storys derselben Creatorin** prü
 ### Leonie
 | Story | Mechanik | Format |
 |---|---|---|
+| Upload 69: Schaumbad, POV auf ihre angewinkelten Beine, Schrift-Tattoos an den Oberschenkeln, Kerze auf der Wannenablage, glänzend nasse Haut – `should i stand up in the tub for u? 🫧` (offen) | REVEAL | Q-Sticker |
 | Upload 57: Handschellen – `can't undress myself with these cuffs on... will u do it for me? ⛓️` (offen; Emoji 🥺 ersetzt: „passt nicht wirklich“) | JOIN/ROLEPLAY | Q-Sticker |
 | Upload 57: Handschellen, schwarzer BH, Schlangen-Slip, Kniestrümpfe – `gonna search me, officer? 🚨` (verworfen, Nutzer: „direkter, sehr langweilig“) | ROLEPLAY | Q-Sticker |
 | Bett auf dem Rücken, rotes Set, rote Lippen – aktuell nur Sticker `can i leave my lipstick all over u?` (Nutzer: „ja besser“, noch weiblicher; vorher `want my red lipstick all over u?`) | JOIN/FANTASIE | Q-Sticker |
