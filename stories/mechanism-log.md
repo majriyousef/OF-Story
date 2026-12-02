@@ -139,7 +139,8 @@ Pflicht vor jeder neuen Story: Die letzten **3 Storys derselben Creatorin** prü
 ### Leonie
 | Story | Mechanik | Format |
 |---|---|---|
-| Upload 69: Schaumbad, POV auf ihre angewinkelten Beine, Kerze – `wanna guess where my other hand is under all this foam? 🫧` (offen; Neuanalyse: eine Hand hält das Handy, die andere ist unsichtbar) | GAME/FANTASIE | Q-Sticker |
+| Upload 69: Schaumbad, POV auf ihre angewinkelten Beine, Kerze – `wanna get in the tub with me? i'm naked under all this foam 🫧` (offen; Nutzer: „Richtung zusammen baden, Trigger nicht vergessen, Checkliste“) | JOIN | Q-Sticker |
+| Upload 69: `wanna guess where my other hand is under all this foam? 🫧` (nicht gewählt, Nutzer wollte „zusammen baden“) | GAME | Q-Sticker |
 | Upload 69: `should i stand up in the tub for u? 🫧` (verworfen, Nutzer: „ergibt kein Sinn, kein Trigger, wenn sie aufsteht bringt es nichts“) | REVEAL | Q-Sticker |
 | Upload 57: Handschellen – `can't undress myself with these cuffs on... will u do it for me? ⛓️` (offen; Emoji 🥺 ersetzt: „passt nicht wirklich“) | JOIN/ROLEPLAY | Q-Sticker |
 | Upload 57: Handschellen, schwarzer BH, Schlangen-Slip, Kniestrümpfe – `gonna search me, officer? 🚨` (verworfen, Nutzer: „direkter, sehr langweilig“) | ROLEPLAY | Q-Sticker |
