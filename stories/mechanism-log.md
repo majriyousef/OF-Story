@@ -80,7 +80,7 @@ Pflicht vor jeder neuen Story: Die letzten **3 Storys derselben Creatorin** prü
 ### Sarah
 | Story | Mechanik | Format |
 |---|---|---|
-| Upload 70: pink-weißer Spitzen-Push-up-BH, roter Lippenstift – DM-Story: Text `trying on my new lingerie 🩷` + Text `message me if you want the bra off 💋` (offen; Nutzer: „DM-Me-Story einfügen“) | DM-REWARD | Text |
+| Upload 70: pink-weißer Spitzen-Push-up-BH, roter Lippenstift – DM-Story: Text `trying on my new lingerie 🩷` + Text `message me if you want me without it 💋` (offen; Nutzer: „lieber ohne Lingerie?“ – vorher `…if you want the bra off`) | DM-REWARD | Text |
 | Upload 70: Text `trying on my new lingerie 🩷` + Q `should i take the bra off for you? 💋` (ersetzt durch DM-Variante, keine doppelte CTA) | REVEAL | Text + Sticker |
 | Upload 65: Rückansicht, mintfarbenes Teil (eher Body), weiße Strümpfe, Esszimmer mit Glastisch – `would you rather bend me over this table with my lingerie on or off? 🩵` (offen; Nutzer: „haben zwei Fragen jetzt“ – vorher `would you bend me over this table, with or without my lingerie?`) | CHOICE/FANTASIE | Q-Sticker |
 | Upload 65: `undress me and bend me over this table? 🩵` (ersetzt) | FANTASIE/JOIN | Q-Sticker |
