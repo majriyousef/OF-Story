@@ -386,6 +386,8 @@ Nutzer-Feedback (Originalwortlaut): „Leonie story direkter, sehr langweilig. L
 
 - Leonie Badewanne (Nutzer, 02.12.2026: „ergibt kein Sinn, kein Trigger, wenn sie aufsteht bringt es nichts“ zu `should i stand up in the tub for u?`): Eine Bewegung, die nur „mehr Körper“ zeigt, ist kein Trigger. Bei POV-Selfies zählen, was die Pose verrät: Eine Hand hält das Handy, die **andere ist unsichtbar** – das ist die naheliegende Fantasie (sie spielt unter dem Schaum mit sich). Regel: Bei POV-Bildern fragen „Was tut die Hand, die man nicht sieht?“
 
+- Batch 02.12.2026 (Nutzer: „Sarah neue Unterwäsche, BH ausziehen. Lina sehr AI-like. Jenny was sich hinter dem Cowboyhut befindet. Leni Hände weg oder Hände runter. Leonie same, kann aber auch sowas wie ‚schon mal‘“): `on my knees for u... should the bra come off first?` wirkte AI – Porno-Floskel als Fragment plus konstruierte Frage (`should the X come off first`). Menschlicher ist eine selbstironische Bemerkung über das Foto (`this angle makes my boobs look even bigger`) + simple Wunschfrage (Grundmuster wie LIN-007). Bewährte Nutzer-Bausteine: „was ist hinter X“ (Reveal hinter dem verdeckenden Gegenstand), „Hand weg oder tiefer“ (beide Antworten heiß), „ever …?“ (Erfahrungsfrage mit Fantasie-Trigger).
+
 ## 4. Variation vor dem Entwurf prüfen, nicht danach
 
 - Archiv der Creatorin auf Format **und Pointe** prüfen. Beispiel: „one tiny clasp holding these two together“ wiederholte LIN-002 („barely holding this look together“).
