@@ -82,6 +82,13 @@ Gespeichert ist pro Bild die letzte produktionsfähige Fassung aus dem gemeinsam
 - **Chatter-Hinweis:** Auf „yes“ das PPV mit geöffneten Knien (Brüste und Pussy sichtbar), z. B. „just for u 🫣“. Abends posten (LED-Licht).
 - **Freigabe:** Nutzer („finde den ersten gut … nicht direkt pussy/tits sagen, spiel mit seiner Fantasie“)
 
+### JEN-011 — Nackt in pinker Dusche, Cowboyhut vor den Brüsten
+
+- **Bild:** Upload 72 (Original-Dateiname fehlt)
+- **Question-Sticker:** `wanna see what's behind this hat? 🤠`
+- **Chatter-Hinweis:** Auf „yes“ das PPV ohne Hut vor den Brüsten.
+- **Freigabe:** Nutzer („Jenny ist gut“, 02.12.2026)
+
 ## Lina
 
 ### LIN-001 — Brüste auf dem Tisch, Kaffee
@@ -143,6 +150,14 @@ Gespeichert ist pro Bild die letzte produktionsfähige Fassung aus dem gemeinsam
 - **Normaler Text:** keiner
 - **Chatter-Hinweis:** Auf „yes“: „then mine's coming off first 😏“ + PPV ohne Bikini in der Sauna.
 - **Freigabe:** Nutzer/Team-Feedback (27.11.2026: „eher fragen, ob er Lust hätte, in die Sauna zu kommen … ohne dripping, Question-Sticker mit Sauna“); Vorversionen `i'm dripping in here 🫠` + `can u help me out of this bikini? 👙` / `wanna come sweat with me? 😉`
+
+### LIN-009 — Selfie von oben, roter Riemchen-BH
+
+- **Bild:** Upload 71 (Original-Dateiname fehlt; kniet auf dem Boden, Kamera von oben, Schmollmund)
+- **Text:** `this angle makes my boobs look even bigger 😅`
+- **Question-Sticker:** `wanna see them without the bra? 😘`
+- **Chatter-Hinweis:** Auf „yes“ das PPV ohne BH aus derselben Perspektive von oben.
+- **Freigabe:** Nutzer („Lina ist gut, vielleicht auch mit Text“, 02.12.2026)
 
 ## Sarah
 

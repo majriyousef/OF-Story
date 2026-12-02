@@ -31,7 +31,7 @@ Pflicht vor jeder neuen Story: Die letzten **3 Storys derselben Creatorin** prü
 ### Leni
 | Story | Mechanik | Format |
 |---|---|---|
-| Upload 73: nackt auf dem Sofa, eine Hand vor der Brust – `should i move my hand away or a little lower? 😏` (offen; Nutzer: „Hände weg oder Hände runter“; vorher `wanna replace my hand with ur mouth?`) | CHOICE | Q-Sticker |
+| Upload 73: nackt auf dem Sofa, Hand vor der Brust – Caption von LEN-003 übernommen: `my hand is covering exactly what you came here to see 🤭` + `would you rather see my hand between my legs? 🐱` (Nutzer: „fast dasselbe Bild, anderer Winkel, Caption kann genau gleich sein“) | REVEAL/CHOICE | Text + Sticker |
 | Upload 68: Werkstatt nackt vor offener Motorhaube, Hand vor der Pussy – `should i spread my legs on the hood for u? 😏` (offen; Nutzer-Idee „spread my legs auf Motorhaube für dich“; `on ur car` verworfen: „ur random, muss etwas besser“) | REVEAL/FANTASIE | Q-Sticker |
 | Upload 68: `fixed ur car... wanna take me on the hood as a thank u? 😏` (ersetzt: Sex-Fantasie ohne konkretes Produkt, länger) | ROLEPLAY/FANTASIE | Q-Sticker |
 | Upload 68: `fixed ur car... do i get my reward on the hood? 😏` (ersetzt: Trigger nur angedeutet, „my reward“ holprig, er äußert keinen Wunsch) | ROLEPLAY | Q-Sticker |
@@ -57,7 +57,7 @@ Pflicht vor jeder neuen Story: Die letzten **3 Storys derselben Creatorin** prü
 ### Jenny
 | Story | Mechanik | Format |
 |---|---|---|
-| Upload 72: nackt in pinker Dusche, Cowboyhut vor den Brüsten – `wanna see what's behind this hat? 🤠` (offen; Nutzer: „was sich hinter dem Cowboyhut befindet“; vorher `should i put this hat on and ride u?`) | REVEAL | Q-Sticker |
+| JEN-011 Upload 72: nackt in pinker Dusche, Cowboyhut vor den Brüsten – `wanna see what's behind this hat? 🤠` (Nutzer: „Jenny ist gut“) | REVEAL | Q-Sticker |
 | Upload 66: Bad, weißes Handtuch, Arm/Hand hält es an der Brust, Kussmund, Tageslicht – `should i let this towel drop for u? 😘` (offen; Nutzer: „nein, ohne kiss, direkt: soll ich Handtuch für dich fallen lassen“ – vorher `if i drop this towel, are u gonna kiss me back?`) | REVEAL/GAME | Q-Sticker |
 | Upload 62: Spiegel-Selfie am Boden, Beine gespreizt, schwarze Lederstiefel, weißes Set – `should i move my panties to the side for u? 🫦` (offen; Nutzer: „nein, ob SIE das machen soll“ – vorher `wanna move my panties to the side for me?` / `wanna push my panties to the side?` ließen ihn handeln; Stiefel-Wahl verworfen, wiederholt JEN-007) | JOIN | Q-Sticker |
 | Upload 58: Cowboyhut, zieht BH-Träger runter – `one more pull and my boobs are out... want me to? 🤠` (aktuell; Nutzer: „davor war besser“) | REVEAL | Q-Sticker |
@@ -80,7 +80,7 @@ Pflicht vor jeder neuen Story: Die letzten **3 Storys derselben Creatorin** prü
 ### Sarah
 | Story | Mechanik | Format |
 |---|---|---|
-| Upload 70: pink-weißer Spitzen-Push-up-BH, roter Lippenstift – `new lingerie today... should i take the bra off for you? 💋` (offen; Nutzer: „neue Unterwäsche, BH ausziehen“; vorher `do you want to slide between these?`) | REVEAL | Q-Sticker |
+| Upload 70: pink-weißer Spitzen-Push-up-BH, roter Lippenstift – Text `trying on my new lingerie 🩷` + Q `should i take the bra off for you? 💋` (offen; Nutzer: „eventuell mit Text“) | REVEAL | Text + Sticker |
 | Upload 65: Rückansicht, mintfarbenes Teil (eher Body), weiße Strümpfe, Esszimmer mit Glastisch – `would you rather bend me over this table with my lingerie on or off? 🩵` (offen; Nutzer: „haben zwei Fragen jetzt“ – vorher `would you bend me over this table, with or without my lingerie?`) | CHOICE/FANTASIE | Q-Sticker |
 | Upload 65: `undress me and bend me over this table? 🩵` (ersetzt) | FANTASIE/JOIN | Q-Sticker |
 | Upload 65: `bend me over this table like this, or naked? 🩵` (ersetzt: „or naked“ wirkt angehängt) | CHOICE/FANTASIE | Q-Sticker |
@@ -118,7 +118,7 @@ Pflicht vor jeder neuen Story: Die letzten **3 Storys derselben Creatorin** prü
 ### Lina
 | Story | Mechanik | Format |
 |---|---|---|
-| Upload 71: Selfie von oben, kniet, roter Riemchen-BH – `this angle makes my boobs look even bigger... wanna see them without the bra? 😘` (offen; vorher `on my knees for u... should the bra come off first?` → Nutzer: „sehr AI-like“) | REVEAL | Q-Sticker |
+| LIN-009 Upload 71: Selfie von oben, roter Riemchen-BH – Text `this angle makes my boobs look even bigger 😅` + Q `wanna see them without the bra? 😘` (Nutzer: „Lina ist gut, vielleicht auch mit Text“) | REVEAL | Text + Sticker |
 | Upload 63: Gesichts-Selfie; Spiegel zeigt sie von hinten im schwarzen Tanga – `do u want my ass without this thong? 🍑` (aktuell; Brust-Option nach Analyse verworfen: im Bild keine Brüste, zweite Option ohne Bildbezug wirkt zufällig) | REVEAL | Q-Sticker |
 | Upload 63: `do u want my ass without this thong or do u prefer my boobs? 🍑` (verworfen) | CHOICE | Q-Sticker |
 | Upload 63: `which do u want first, my ass without this thong or my boobs? 🍑` (ersetzt durch Nutzer-Formulierung) | CHOICE | Q-Sticker |
@@ -143,7 +143,7 @@ Pflicht vor jeder neuen Story: Die letzten **3 Storys derselben Creatorin** prü
 ### Leonie
 | Story | Mechanik | Format |
 |---|---|---|
-| Upload 74: oben ohne, Zunge raus mit Zungenpiercing – `ever been licked by a tongue piercing? 😛` (offen; Nutzer: „kann auch sowas wie schonmal“; vorher `wanna feel this tongue piercing?`) | FANTASIE/GAME | Q-Sticker |
+| Upload 74: oben ohne, Zunge raus mit Zungenpiercing – `ever felt a tongue piercing down there? 😛` (offen; Schwachstellen-Analyse: `ever been licked by a tongue piercing?` – ein Piercing leckt nicht, Ort fehlte) | FANTASIE/GAME | Q-Sticker |
 | Upload 69: Schaumbad, POV auf ihre angewinkelten Beine, Kerze – `wanna get in the tub with me? i'm naked under all this foam 🫧` (offen; Nutzer: „Richtung zusammen baden, Trigger nicht vergessen, Checkliste“) | JOIN | Q-Sticker |
 | Upload 69: `wanna guess where my other hand is under all this foam? 🫧` (nicht gewählt, Nutzer wollte „zusammen baden“) | GAME | Q-Sticker |
 | Upload 69: `should i stand up in the tub for u? 🫧` (verworfen, Nutzer: „ergibt kein Sinn, kein Trigger, wenn sie aufsteht bringt es nichts“) | REVEAL | Q-Sticker |
