@@ -31,7 +31,7 @@ Pflicht vor jeder neuen Story: Die letzten **3 Storys derselben Creatorin** prü
 ### Leni
 | Story | Mechanik | Format |
 |---|---|---|
-| Upload 73: nackt auf dem Sofa, Hand vor der Brust – Caption von LEN-003 übernommen: `my hand is covering exactly what you came here to see 🤭` + `would you rather see my hand between my legs? 🐱` (Nutzer: „fast dasselbe Bild, anderer Winkel, Caption kann genau gleich sein“) | REVEAL/CHOICE | Text + Sticker |
+| Upload 73: nackt auf dem Sofa, Hand vor der Brust – nur Sticker von LEN-003: `would you rather see my hand between my legs? 🐱` (offen; Nutzer: „Leni-Story ohne Text, oder?“ – Text `my hand is covering exactly what you came here to see` entfällt) | REVEAL | Q-Sticker |
 | Upload 68: Werkstatt nackt vor offener Motorhaube, Hand vor der Pussy – `should i spread my legs on the hood for u? 😏` (offen; Nutzer-Idee „spread my legs auf Motorhaube für dich“; `on ur car` verworfen: „ur random, muss etwas besser“) | REVEAL/FANTASIE | Q-Sticker |
 | Upload 68: `fixed ur car... wanna take me on the hood as a thank u? 😏` (ersetzt: Sex-Fantasie ohne konkretes Produkt, länger) | ROLEPLAY/FANTASIE | Q-Sticker |
 | Upload 68: `fixed ur car... do i get my reward on the hood? 😏` (ersetzt: Trigger nur angedeutet, „my reward“ holprig, er äußert keinen Wunsch) | ROLEPLAY | Q-Sticker |
