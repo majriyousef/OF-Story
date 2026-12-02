@@ -384,6 +384,8 @@ Nutzer-Feedback (Originalwortlaut): „Leonie story direkter, sehr langweilig. L
 
 - Lina Spiegel (29.11.2026, Analyse auf Nutzerfrage „ergibt das überhaupt Sinn?“): Eine zweite Wahl-Option ohne Bildbezug (`or do u prefer my boobs?`, obwohl im Bild nur der Po zu sehen ist) wirkt zufällig wie `or naked` bei Sarah, macht aus einer Wunschfrage eine Geschmacksfrage (`prefer`) und schwächt das eigentliche Produkt. Regel (alle Models): Entweder-oder nur mit Optionen, die beide im Bild angelegt sind; Linas USP ohne Bildbezug gehört in den Chatter-Upsell.
 
+- Leonie Badewanne (Nutzer, 02.12.2026: „ergibt kein Sinn, kein Trigger, wenn sie aufsteht bringt es nichts“ zu `should i stand up in the tub for u?`): Eine Bewegung, die nur „mehr Körper“ zeigt, ist kein Trigger. Bei POV-Selfies zählen, was die Pose verrät: Eine Hand hält das Handy, die **andere ist unsichtbar** – das ist die naheliegende Fantasie (sie spielt unter dem Schaum mit sich). Regel: Bei POV-Bildern fragen „Was tut die Hand, die man nicht sieht?“
+
 ## 4. Variation vor dem Entwurf prüfen, nicht danach
 
 - Archiv der Creatorin auf Format **und Pointe** prüfen. Beispiel: „one tiny clasp holding these two together“ wiederholte LIN-002 („barely holding this look together“).
