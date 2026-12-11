@@ -57,6 +57,7 @@ Pflicht vor jeder neuen Story: Die letzten **3 Storys derselben Creatorin** prü
 ### Jenny
 | Story | Mechanik | Format |
 |---|---|---|
+| Upload 75 (Creatorin nicht genannt, per Gesicht/Herzkette als Jenny erkannt): Schaumbad, dünner Schaum auf den Brüsten, Kussmund – `should i wipe the foam off for u? 🫧` (offen; Nutzer-Optionen: Schaum weg / zusammen baden / er wischt – „sie handelt“ gewählt wie bei Handtuch und Höschen) | REVEAL | Q-Sticker |
 | JEN-011 Upload 72: nackt in pinker Dusche, Cowboyhut vor den Brüsten – `wanna see what's behind this hat? 🤠` (Nutzer: „Jenny ist gut“) | REVEAL | Q-Sticker |
 | Upload 66: Bad, weißes Handtuch, Arm/Hand hält es an der Brust, Kussmund, Tageslicht – `should i let this towel drop for u? 😘` (offen; Nutzer: „nein, ohne kiss, direkt: soll ich Handtuch für dich fallen lassen“ – vorher `if i drop this towel, are u gonna kiss me back?`) | REVEAL/GAME | Q-Sticker |
 | Upload 62: Spiegel-Selfie am Boden, Beine gespreizt, schwarze Lederstiefel, weißes Set – `should i move my panties to the side for u? 🫦` (offen; Nutzer: „nein, ob SIE das machen soll“ – vorher `wanna move my panties to the side for me?` / `wanna push my panties to the side?` ließen ihn handeln; Stiefel-Wahl verworfen, wiederholt JEN-007) | JOIN | Q-Sticker |
