@@ -392,6 +392,8 @@ Nutzer-Feedback (Originalwortlaut): „Leonie story direkter, sehr langweilig. L
 
 - Leni Doggy (Nutzer, 11.12.2026: „Trigger ist da, aber knallt nicht direkt, weil man ‚want me like this‘ liest – unnötig“): Ein weicher Vorlauf vor dem Trigger bremst ihn. Regel (alle Models): Der Trigger gehört an den **Satzanfang** (`take me doggy …`), die Wahl danach. Seine Fantasie über ein Handlungsverb einbauen (`take me`), nicht über eine Umschreibung (`want me like this`).
 
+- Badewannen-Bilder (Abwägung 11.12.2026, Jenny vs. Leonie): Schimmert unter dünnem Schaum schon etwas durch (Jenny), ist der Reveal stärker (`the bubbles aren't hiding much anyway... should i wipe them off for u?`). Ist alles vom Schaum verdeckt und das Bild aus ihrer Sicht (Leonie, nur Beine), wirkt die Einladung stärker (`wanna get in the tub with me? i'm naked under all this foam`). Die jeweils andere Idee ist der Chatter-Upsell.
+
 ## 4. Variation vor dem Entwurf prüfen, nicht danach
 
 - Archiv der Creatorin auf Format **und Pointe** prüfen. Beispiel: „one tiny clasp holding these two together“ wiederholte LIN-002 („barely holding this look together“).
