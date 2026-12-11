@@ -390,6 +390,8 @@ Nutzer-Feedback (Originalwortlaut): „Leonie story direkter, sehr langweilig. L
 
 - Jenny Schaumbad (Nutzer, 11.12.2026: „sagt man foam?“): Im Alltags-Englisch heißt Badeschaum `bubbles` (bubble bath), `foam` klingt technisch. Regel (alle Models): Bei jedem Substantiv prüfen, ob eine Frau es genau so tippen würde – das gebräuchlichste Alltagswort nehmen, nicht das wörtlich übersetzte.
 
+- Leni Doggy (Nutzer, 11.12.2026: „Trigger ist da, aber knallt nicht direkt, weil man ‚want me like this‘ liest – unnötig“): Ein weicher Vorlauf vor dem Trigger bremst ihn. Regel (alle Models): Der Trigger gehört an den **Satzanfang** (`take me doggy …`), die Wahl danach. Seine Fantasie über ein Handlungsverb einbauen (`take me`), nicht über eine Umschreibung (`want me like this`).
+
 ## 4. Variation vor dem Entwurf prüfen, nicht danach
 
 - Archiv der Creatorin auf Format **und Pointe** prüfen. Beispiel: „one tiny clasp holding these two together“ wiederholte LIN-002 („barely holding this look together“).
