@@ -31,7 +31,7 @@ Pflicht vor jeder neuen Story: Die letzten **3 Storys derselben Creatorin** prü
 ### Leni
 | Story | Mechanik | Format |
 |---|---|---|
-| Upload 76 (Creatorin nicht genannt, per dunklen Haaren und Cord-Sofa wie Upload 73 als Leni erkannt): Gesicht ins Kissen, Po hoch, hält ihren Zopf mit der Hand hoch, schwarzer Netz-Body mit Schnür-Cut-out, rotes Licht – `wanna pull my hair from back there? 😏` (offen) | JOIN/FANTASIE | Q-Sticker |
+| Upload 76 (Leni, vom Nutzer bestätigt): Gesicht ins Kissen, Po hoch, hält ihren Zopf mit der Hand hoch, schwarzer Netz-Body mit Schnür-Cut-out, rotes Licht – `wanna pull my hair from back there? 😏` (offen) | JOIN/FANTASIE | Q-Sticker |
 | Upload 73: nackt auf dem Sofa, Hand vor der Brust – nur Sticker von LEN-003: `would you rather see my hand between my legs? 🐱` (offen; Nutzer: „Leni-Story ohne Text, oder?“ – Text `my hand is covering exactly what you came here to see` entfällt) | REVEAL | Q-Sticker |
 | Upload 68: Werkstatt nackt vor offener Motorhaube, Hand vor der Pussy – `should i spread my legs on the hood for u? 😏` (offen; Nutzer-Idee „spread my legs auf Motorhaube für dich“; `on ur car` verworfen: „ur random, muss etwas besser“) | REVEAL/FANTASIE | Q-Sticker |
 | Upload 68: `fixed ur car... wanna take me on the hood as a thank u? 😏` (ersetzt: Sex-Fantasie ohne konkretes Produkt, länger) | ROLEPLAY/FANTASIE | Q-Sticker |
