@@ -388,6 +388,8 @@ Nutzer-Feedback (Originalwortlaut): „Leonie story direkter, sehr langweilig. L
 
 - Batch 02.12.2026 (Nutzer: „Sarah neue Unterwäsche, BH ausziehen. Lina sehr AI-like. Jenny was sich hinter dem Cowboyhut befindet. Leni Hände weg oder Hände runter. Leonie same, kann aber auch sowas wie ‚schon mal‘“): `on my knees for u... should the bra come off first?` wirkte AI – Porno-Floskel als Fragment plus konstruierte Frage (`should the X come off first`). Menschlicher ist eine selbstironische Bemerkung über das Foto (`this angle makes my boobs look even bigger`) + simple Wunschfrage (Grundmuster wie LIN-007). Bewährte Nutzer-Bausteine: „was ist hinter X“ (Reveal hinter dem verdeckenden Gegenstand), „Hand weg oder tiefer“ (beide Antworten heiß), „ever …?“ (Erfahrungsfrage mit Fantasie-Trigger).
 
+- Jenny Schaumbad (Nutzer, 11.12.2026: „sagt man foam?“): Im Alltags-Englisch heißt Badeschaum `bubbles` (bubble bath), `foam` klingt technisch. Regel (alle Models): Bei jedem Substantiv prüfen, ob eine Frau es genau so tippen würde – das gebräuchlichste Alltagswort nehmen, nicht das wörtlich übersetzte.
+
 ## 4. Variation vor dem Entwurf prüfen, nicht danach
 
 - Archiv der Creatorin auf Format **und Pointe** prüfen. Beispiel: „one tiny clasp holding these two together“ wiederholte LIN-002 („barely holding this look together“).
