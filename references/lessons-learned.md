@@ -398,6 +398,8 @@ Nutzer-Feedback (Originalwortlaut): „Leonie story direkter, sehr langweilig. L
 
 - Jenny Close-up (Neuanalyse 24.12.2026): Bei Nahaufnahmen zuerst fragen „Wo wäre sein Gesicht, wenn er die Kamera wäre?“. Zwischen ihren Beinen heißt das Mund/Zunge – diese Fantasie ist stärker als die reine Auszieh-Frage. Eine angehängte Ortsangabe (`in ur dms`) nutzt die Nähe nicht und klingt nach Verkauf.
 
+- Jenny Close-up (Nutzer, 24.12.2026: „ich sehe nichts mit Question-Sticker … das sind einfach random irgendwelche Sachen“): (1) Auch bei mehreren Versionen **jede** im festen Ausgabeformat liefern (`Jenny Story:` / `Question-Sticker:`), dazu die Checkliste sichtbar. (2) Alle Versionen bleiben bei der Idee des Nutzers (hier: up close, Slip zur Seite, DM) und variieren nur die Bauform – keine neuen Themen (Zunge usw.) untermischen. Bewährte Bauformen zuerst nehmen (`doggy with my thong pulled aside, or all the way off?`).
+
 ## 4. Variation vor dem Entwurf prüfen, nicht danach
 
 - Archiv der Creatorin auf Format **und Pointe** prüfen. Beispiel: „one tiny clasp holding these two together“ wiederholte LIN-002 („barely holding this look together“).
