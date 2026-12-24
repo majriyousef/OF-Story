@@ -406,6 +406,8 @@ Nutzer-Feedback (Originalwortlaut): „Leonie story direkter, sehr langweilig. L
 
 - Jenny Close-up (Nutzer, 24.12.2026: „warum nicht fingern?“): Gibt es ein konkretes PPV (Finger-Video), soll die Story genau diese Handlung anbieten, statt sie in den Chatter-Upsell zu schieben. Umschreibungen (`what my fingers do under …`) klingen random; die Handlung direkt und für ihn nennen (`finger myself for u`). Das ist auf Nutzerwunsch auch bei Jenny erlaubt; `pussy`/`tits` bleiben draußen.
 
+- Jenny Reuse (24.12.2026, alte Story `i know this is a very dirty question but would you rather eat it or finger it? 🙈`): Bei Reuse den Kern der alten Story prüfen und nur das Schwache tauschen. Stark war die Wahl mit zwei heißen Handlungen; schwach waren der lange Vorlauf, das unpersönliche `it` und dass keine Option auf das Video zeigt. Regel (alle Models): Bei einer Wahl führt mindestens eine Option wörtlich zum vorhandenen PPV (`… or watch me finger myself?`).
+
 ## 4. Variation vor dem Entwurf prüfen, nicht danach
 
 - Archiv der Creatorin auf Format **und Pointe** prüfen. Beispiel: „one tiny clasp holding these two together“ wiederholte LIN-002 („barely holding this look together“).

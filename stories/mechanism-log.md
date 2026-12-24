@@ -59,6 +59,8 @@ Pflicht vor jeder neuen Story: Die letzten **3 Storys derselben Creatorin** prü
 ### Jenny
 | Story | Mechanik | Format |
 |---|---|---|
+| Upload 77/78 (Reuse): Nahaufnahme von unten, grüner Slip, oben ohne – `eat me out or watch me finger myself? 🫣` (offen, Empfehlung; Kern der alten Story behalten, Vorlauf gestrichen, zweite Option = Finger-Video) | CHOICE/FANTASIE | Q-Sticker |
+| Upload 78: alte, bereits gepostete Story zu diesem Bild – Text `i know this is a very dirty question but would you rather eat it or finger it? 🙈` (Nutzer: „nicht besonders gut, aber ein Denkanstoß“) | CHOICE | Text |
 | Upload 77: Nahaufnahme von unten, grüner Slip, oben ohne – `should i pull my panties aside and finger myself for u? 😏` (offen, Empfehlung; Nutzer: „warum nicht fingern?“ – entspricht genau dem PPV-Video) | REVEAL | Q-Sticker |
 | Upload 77: Nahaufnahme von unten, sie sitzt breitbeinig über der Kamera, grüner Slip, oben ohne – `should i sit on ur face with my panties pulled aside or off? 😏` (offen; Nutzer-Idee „Sit-on-your-face“, dann „lieber zur Seite schieben“; vorher `…with or without my panties?`; Finger-Videos als PPV) | CHOICE/FANTASIE | Q-Sticker |
 | Upload 77: `wanna see up close what my fingers do under these panties? 😏` und Fassung ohne „up close“ (verworfen, Nutzer: „hört sich scheiße an … sehr random“) | REVEAL | Q-Sticker |
