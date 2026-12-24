@@ -59,7 +59,8 @@ Pflicht vor jeder neuen Story: Die letzten **3 Storys derselben Creatorin** prü
 ### Jenny
 | Story | Mechanik | Format |
 |---|---|---|
-| Upload 77/78 (Reuse): Nahaufnahme von unten, grüner Slip, oben ohne – `should i pull my panties aside just for u? 😏` (offen; Nutzer-Formulierung „für dich extra“; „dm me“ gestrichen: „hört sich sehr kacke an“) | REVEAL | Q-Sticker |
+| Upload 77/78 (Reuse): Nahaufnahme von unten, grüner Slip, oben ohne – `wanna watch me pull my panties aside and pretend my fingers are urs? 😏` (offen, aktuell; Nutzer: „eher fragen, ob er das sehen möchte“) | FANTASIE/REVEAL | Q-Sticker |
+| Upload 77/78 (Reuse): Nahaufnahme von unten, grüner Slip, oben ohne – `should i pull my panties aside just for u? 😏` (Alternative; Nutzer-Formulierung „für dich extra“; „dm me“ gestrichen: „hört sich sehr kacke an“) | REVEAL | Q-Sticker |
 | Upload 77/78: `should i pull my panties aside and pretend my fingers are urs? 😏` (ersetzt durch Nutzer-Formulierung; Idee mit seinen Fingern bleibt für den Chatter) | FANTASIE/REVEAL | Q-Sticker |
 | Upload 77/78 (Reuse): Nahaufnahme von unten, grüner Slip, oben ohne – `eat me out or watch me finger myself? 🫣` (verworfen, Nutzer: „mit Eat finde ich nicht gut, schlecht umgesetzt“) | CHOICE/FANTASIE | Q-Sticker |
 | Upload 78: alte, bereits gepostete Story zu diesem Bild – Text `i know this is a very dirty question but would you rather eat it or finger it? 🙈` (Nutzer: „nicht besonders gut, aber ein Denkanstoß“) | CHOICE | Text |
