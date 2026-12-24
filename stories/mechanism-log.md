@@ -59,7 +59,8 @@ Pflicht vor jeder neuen Story: Die letzten **3 Storys derselben Creatorin** prü
 ### Jenny
 | Story | Mechanik | Format |
 |---|---|---|
-| Upload 77: Nahaufnahme von unten zwischen gespreizten Beinen, grüner Slip mit Riemchen, oben ohne – `should i pull my panties aside in ur dms? 🫣` (offen; Nutzer: „eine Sache, Question-Sticker, stärkste Version, mit DMs verbinden“) | REVEAL/DM | Q-Sticker |
+| Upload 77: Nahaufnahme, Kamera direkt zwischen den gespreizten Beinen, grüner Slip, oben ohne – 5 Versionen zur Wahl: (1, Empfehlung) `my fingers or ur tongue first? 😏` · (2) `wanna watch me touch myself this close? 🫣` · (3) `tongue over my panties, or pull them aside first? 😛` · (4) `should i pull my panties aside this close to u? 🫣` · (5) `want this view in ur dms without the panties? 😏` (offen, Nutzer wählt) | CHOICE/FANTASIE/REVEAL | Q-Sticker |
+| Upload 77: `should i pull my panties aside in ur dms? 🫣` (ersetzt: Nähe der Kamera ungenutzt, er kommt nicht vor, fast gleich wie Upload 62) | REVEAL/DM | Q-Sticker |
 | Upload 77: Text `dm me and i'll push my panties aside for u` + Q `should i use my fingers too?` (verworfen: „doppelt reingemacht“) | DM-REWARD/REVEAL | Text + Sticker |
 | Upload 75 (Creatorin nicht genannt, per Gesicht/Herzkette als Jenny erkannt): Schaumbad, dünner Schaum auf den Brüsten, Kussmund – nur Q `the bubbles aren't hiding much anyway... should i wipe them off for u? 🫧` (offen; Analyse mit/ohne Text 5×: Bemerkung behalten, aber im Sticker wie SAR-007/LIN-007; vorher Text `the bubbles aren't hiding much anyway 🙈` + Q `should i wipe them off for u?` bzw. `should i wipe the foam off for u?`; Nutzer-Optionen: Schaum weg / zusammen baden / er wischt – „sie handelt“ gewählt wie bei Handtuch und Höschen) | REVEAL | Q-Sticker |
 | JEN-011 Upload 72: nackt in pinker Dusche, Cowboyhut vor den Brüsten – `wanna see what's behind this hat? 🤠` (Nutzer: „Jenny ist gut“) | REVEAL | Q-Sticker |

@@ -396,6 +396,8 @@ Nutzer-Feedback (Originalwortlaut): „Leonie story direkter, sehr langweilig. L
 
 - Jenny Close-up (Nutzer, 24.12.2026: „jetzt hast du ja doppelt reingemacht, einfach direkt, eine Sache“): DM-Aufforderung im Text plus zweite Handlung im Sticker sind zwei Angebote. Regel (alle Models): Eine Story = eine Handlung = eine Frage. Soll die DM vorkommen, gehört sie in denselben Satz (`should i pull my panties aside in ur dms?`). Steigerungen (Finger usw.) sind Chatter-Upsell.
 
+- Jenny Close-up (Neuanalyse 24.12.2026): Bei Nahaufnahmen zuerst fragen „Wo wäre sein Gesicht, wenn er die Kamera wäre?“. Zwischen ihren Beinen heißt das Mund/Zunge – diese Fantasie ist stärker als die reine Auszieh-Frage. Eine angehängte Ortsangabe (`in ur dms`) nutzt die Nähe nicht und klingt nach Verkauf.
+
 ## 4. Variation vor dem Entwurf prüfen, nicht danach
 
 - Archiv der Creatorin auf Format **und Pointe** prüfen. Beispiel: „one tiny clasp holding these two together“ wiederholte LIN-002 („barely holding this look together“).
