@@ -89,6 +89,15 @@ Gespeichert ist pro Bild die letzte produktionsfähige Fassung aus dem gemeinsam
 - **Chatter-Hinweis:** Auf „yes“ das PPV ohne Hut vor den Brüsten.
 - **Freigabe:** Nutzer („Jenny ist gut“, 02.12.2026)
 
+### JEN-012 — Close-up von unten, grüner Slip, oben ohne (Reuse)
+
+- **Bild:** Upload 77 (Original-Dateiname fehlt; Kamera zwischen den gespreizten Beinen, grüner Slip mit Netz-Front und Riemchen)
+- **Question-Sticker:** `wanna watch me use my fingers for u? 😏`
+- **Normaler Text:** keiner
+- **Chatter-Hinweis:** Auf „yes“ das Close-up-Video (Slip zur Seite, Finger) als PPV, z. B. „made this one just for u 😏“. Upsell: das Video ganz ohne Slip.
+- **Frühere Story zum selben Bild:** `i know this is a very dirty question but would you rather eat it or finger it? 🙈`
+- **Freigabe:** Nutzer („die kürzere Version“, 24.12.2026)
+
 ## Lina
 
 ### LIN-001 — Brüste auf dem Tisch, Kaffee
