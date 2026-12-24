@@ -402,6 +402,8 @@ Nutzer-Feedback (Originalwortlaut): „Leonie story direkter, sehr langweilig. L
 
 - Jenny Close-up (Nutzer, 24.12.2026: „unter dem Slip ist die Pussy zu sehen, also da ist keine Schwachstelle“): Ich hatte `wanna see what my fingers do under these panties?` als Logikfehler gewertet, weil man unter dem Stoff nichts sieht. Das war überinterpretiert: Das Verdeckte **ist** der Reiz, und das Video löst es auf. Regel (alle Models): Dass etwas im Bild noch verdeckt ist, ist kein Logikfehler, sondern der Kaufgrund. Vor jeder Logik-Kritik fragen, ob ein Fan daran hängen bleiben würde.
 
+- Jenny Close-up (Nutzer, 24.12.2026: „hört sich scheiße an … sehr random … vielleicht eine Sit-on-your-face-Fantasie“): `wanna see up close what my fingers do under these panties?` reiht Bildinfos aneinander, ohne Szene mit ihm. Regel (alle Models): Bei Kamera von unten ist die naheliegende Szene, dass sie über ihm sitzt. Nahaufnahme nicht als Wort (`up close`) einbauen, sondern als Fantasie, die nur aus dieser Nähe Sinn ergibt (`should i sit on ur face with or without my panties?`).
+
 ## 4. Variation vor dem Entwurf prüfen, nicht danach
 
 - Archiv der Creatorin auf Format **und Pointe** prüfen. Beispiel: „one tiny clasp holding these two together“ wiederholte LIN-002 („barely holding this look together“).
