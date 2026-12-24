@@ -59,7 +59,7 @@ Pflicht vor jeder neuen Story: Die letzten **3 Storys derselben Creatorin** prü
 ### Jenny
 | Story | Mechanik | Format |
 |---|---|---|
-| Upload 77: Nahaufnahme von unten, sie sitzt breitbeinig über der Kamera, grüner Slip, oben ohne – `should i sit on ur face with or without my panties? 😏` (offen; Nutzer-Idee „Sit-on-your-face-Fantasie“, Finger-Videos als PPV) | CHOICE/FANTASIE | Q-Sticker |
+| Upload 77: Nahaufnahme von unten, sie sitzt breitbeinig über der Kamera, grüner Slip, oben ohne – `should i sit on ur face with my panties pulled aside or off? 😏` (offen; Nutzer-Idee „Sit-on-your-face“, dann „lieber zur Seite schieben“; vorher `…with or without my panties?`; Finger-Videos als PPV) | CHOICE/FANTASIE | Q-Sticker |
 | Upload 77: `wanna see up close what my fingers do under these panties? 😏` und Fassung ohne „up close“ (verworfen, Nutzer: „hört sich scheiße an … sehr random“) | REVEAL | Q-Sticker |
 | Upload 77: `wanna see what my fingers do once i pull my panties aside? 😏` (ersetzt: länger, nimmt die Neugier vorweg) | REVEAL | Q-Sticker |
 | Upload 77: Nahaufnahme, Kamera direkt zwischen den gespreizten Beinen, grüner Slip, oben ohne – 5 Versionen, alle beim Thema „up close / zur Seite“: (1, Empfehlung) `up close with my panties pulled aside, or all the way off? 😏` · (2) `this close and my panties are still in the way... should i pull them aside for u? 🫣` · (3) `should i pull my panties aside and send u the close-up? 🫣` · (4) `wanna watch me pull my panties aside this close? 🫣` · (5) `wanna see what my fingers do under these panties? 😏` (offen, Nutzer wählt) | CHOICE/REVEAL | Q-Sticker |
