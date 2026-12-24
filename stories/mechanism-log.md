@@ -59,6 +59,7 @@ Pflicht vor jeder neuen Story: Die letzten **3 Storys derselben Creatorin** prü
 ### Jenny
 | Story | Mechanik | Format |
 |---|---|---|
+| Upload 77: Nahaufnahme von unten, grüner Slip, oben ohne – `should i pull my panties aside and finger myself for u? 😏` (offen, Empfehlung; Nutzer: „warum nicht fingern?“ – entspricht genau dem PPV-Video) | REVEAL | Q-Sticker |
 | Upload 77: Nahaufnahme von unten, sie sitzt breitbeinig über der Kamera, grüner Slip, oben ohne – `should i sit on ur face with my panties pulled aside or off? 😏` (offen; Nutzer-Idee „Sit-on-your-face“, dann „lieber zur Seite schieben“; vorher `…with or without my panties?`; Finger-Videos als PPV) | CHOICE/FANTASIE | Q-Sticker |
 | Upload 77: `wanna see up close what my fingers do under these panties? 😏` und Fassung ohne „up close“ (verworfen, Nutzer: „hört sich scheiße an … sehr random“) | REVEAL | Q-Sticker |
 | Upload 77: `wanna see what my fingers do once i pull my panties aside? 😏` (ersetzt: länger, nimmt die Neugier vorweg) | REVEAL | Q-Sticker |

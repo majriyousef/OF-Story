@@ -404,6 +404,8 @@ Nutzer-Feedback (Originalwortlaut): „Leonie story direkter, sehr langweilig. L
 
 - Jenny Close-up (Nutzer, 24.12.2026: „hört sich scheiße an … sehr random … vielleicht eine Sit-on-your-face-Fantasie“): `wanna see up close what my fingers do under these panties?` reiht Bildinfos aneinander, ohne Szene mit ihm. Regel (alle Models): Bei Kamera von unten ist die naheliegende Szene, dass sie über ihm sitzt. Nahaufnahme nicht als Wort (`up close`) einbauen, sondern als Fantasie, die nur aus dieser Nähe Sinn ergibt (`should i sit on ur face with or without my panties?`).
 
+- Jenny Close-up (Nutzer, 24.12.2026: „warum nicht fingern?“): Gibt es ein konkretes PPV (Finger-Video), soll die Story genau diese Handlung anbieten, statt sie in den Chatter-Upsell zu schieben. Umschreibungen (`what my fingers do under …`) klingen random; die Handlung direkt und für ihn nennen (`finger myself for u`). Das ist auf Nutzerwunsch auch bei Jenny erlaubt; `pussy`/`tits` bleiben draußen.
+
 ## 4. Variation vor dem Entwurf prüfen, nicht danach
 
 - Archiv der Creatorin auf Format **und Pointe** prüfen. Beispiel: „one tiny clasp holding these two together“ wiederholte LIN-002 („barely holding this look together“).
