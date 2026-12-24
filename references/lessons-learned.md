@@ -410,6 +410,8 @@ Nutzer-Feedback (Originalwortlaut): „Leonie story direkter, sehr langweilig. L
 
 - Jenny Close-up (Nutzer, 24.12.2026: „Trigger ist sehr gut da, aber sehr zu direkt, es wird wenig mit seiner Fantasie gespielt“ zu `…finger myself for u?`; „du änderst jedes Mal deine Meinung“): (1) Trigger und Fantasie verbinden, indem **er** in ihrer Handlung vorkommt: `pretend my fingers are urs` statt `finger myself`. Sie macht es, das Video passt, in seinem Kopf ist es seine Hand. (2) Nicht nach jeder Rückfrage eine neue Favoritin nennen – eine Empfehlung mit Gründen abgeben und dabei bleiben, bis der Nutzer sie ablehnt.
 
+- Jenny Close-up (Nutzer, 24.12.2026: „ohne dm me, hört sich sehr kacke an“): Ein Question-Sticker fordert schon zur Antwort auf. `dm me` dahinter ist eine zweite Aufforderung und zerstört den Ton. Regel (alle Models): `dm me` nur in reinen Text-Storys ohne Sticker; Nähe im Sticker über `just for u` herstellen.
+
 ## 4. Variation vor dem Entwurf prüfen, nicht danach
 
 - Archiv der Creatorin auf Format **und Pointe** prüfen. Beispiel: „one tiny clasp holding these two together“ wiederholte LIN-002 („barely holding this look together“).
