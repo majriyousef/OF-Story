@@ -59,7 +59,8 @@ Pflicht vor jeder neuen Story: Die letzten **3 Storys derselben Creatorin** prü
 ### Jenny
 | Story | Mechanik | Format |
 |---|---|---|
-| Upload 77: Nahaufnahme von unten zwischen gespreizten Beinen, grüner Slip mit Riemchen und Netz-Front, oben ohne – Text `dm me and i'll push my panties aside for u 🫣` + Q `should i use my fingers too? 😏` (offen; Nutzer: DM-me, zur Seite schieben, up close; Produkt: Close-up-Videos mit Fingern) | DM-REWARD/REVEAL | Text + Sticker |
+| Upload 77: Nahaufnahme von unten zwischen gespreizten Beinen, grüner Slip mit Riemchen, oben ohne – `should i pull my panties aside in ur dms? 🫣` (offen; Nutzer: „eine Sache, Question-Sticker, stärkste Version, mit DMs verbinden“) | REVEAL/DM | Q-Sticker |
+| Upload 77: Text `dm me and i'll push my panties aside for u` + Q `should i use my fingers too?` (verworfen: „doppelt reingemacht“) | DM-REWARD/REVEAL | Text + Sticker |
 | Upload 75 (Creatorin nicht genannt, per Gesicht/Herzkette als Jenny erkannt): Schaumbad, dünner Schaum auf den Brüsten, Kussmund – nur Q `the bubbles aren't hiding much anyway... should i wipe them off for u? 🫧` (offen; Analyse mit/ohne Text 5×: Bemerkung behalten, aber im Sticker wie SAR-007/LIN-007; vorher Text `the bubbles aren't hiding much anyway 🙈` + Q `should i wipe them off for u?` bzw. `should i wipe the foam off for u?`; Nutzer-Optionen: Schaum weg / zusammen baden / er wischt – „sie handelt“ gewählt wie bei Handtuch und Höschen) | REVEAL | Q-Sticker |
 | JEN-011 Upload 72: nackt in pinker Dusche, Cowboyhut vor den Brüsten – `wanna see what's behind this hat? 🤠` (Nutzer: „Jenny ist gut“) | REVEAL | Q-Sticker |
 | Upload 66: Bad, weißes Handtuch, Arm/Hand hält es an der Brust, Kussmund, Tageslicht – `should i let this towel drop for u? 😘` (offen; Nutzer: „nein, ohne kiss, direkt: soll ich Handtuch für dich fallen lassen“ – vorher `if i drop this towel, are u gonna kiss me back?`) | REVEAL/GAME | Q-Sticker |

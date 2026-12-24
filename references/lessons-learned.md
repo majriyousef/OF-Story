@@ -394,6 +394,8 @@ Nutzer-Feedback (Originalwortlaut): „Leonie story direkter, sehr langweilig. L
 
 - Badewannen-Bilder (Abwägung 11.12.2026, Jenny vs. Leonie): Schimmert unter dünnem Schaum schon etwas durch (Jenny), ist der Reveal stärker (`the bubbles aren't hiding much anyway... should i wipe them off for u?`). Ist alles vom Schaum verdeckt und das Bild aus ihrer Sicht (Leonie, nur Beine), wirkt die Einladung stärker (`wanna get in the tub with me? i'm naked under all this foam`). Die jeweils andere Idee ist der Chatter-Upsell.
 
+- Jenny Close-up (Nutzer, 24.12.2026: „jetzt hast du ja doppelt reingemacht, einfach direkt, eine Sache“): DM-Aufforderung im Text plus zweite Handlung im Sticker sind zwei Angebote. Regel (alle Models): Eine Story = eine Handlung = eine Frage. Soll die DM vorkommen, gehört sie in denselben Satz (`should i pull my panties aside in ur dms?`). Steigerungen (Finger usw.) sind Chatter-Upsell.
+
 ## 4. Variation vor dem Entwurf prüfen, nicht danach
 
 - Archiv der Creatorin auf Format **und Pointe** prüfen. Beispiel: „one tiny clasp holding these two together“ wiederholte LIN-002 („barely holding this look together“).
