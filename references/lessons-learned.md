@@ -412,6 +412,8 @@ Nutzer-Feedback (Originalwortlaut): „Leonie story direkter, sehr langweilig. L
 
 - Jenny Close-up (Nutzer, 24.12.2026: „ohne dm me, hört sich sehr kacke an“): Ein Question-Sticker fordert schon zur Antwort auf. `dm me` dahinter ist eine zweite Aufforderung und zerstört den Ton. Regel (alle Models): `dm me` nur in reinen Text-Storys ohne Sticker; Nähe im Sticker über `just for u` herstellen.
 
+- Jenny Close-up, Abschluss (Nutzer, 24.12.2026: „ich habe die Schnauze voll, dass du jedes Mal dein Ergebnis änderst“): Eine archivierte Story ist fertig. Auf „kann man das besser machen?“ nur dann eine neue Fassung zeigen, wenn sie eine echte Schwäche behebt, sonst klar sagen: bleibt so. Nähe-Zusätze (`this close to u`, `up close`) hat der Nutzer dreimal abgelehnt – bei Nahaufnahmen nicht mehr anhängen, das Bild zeigt es.
+
 ## 4. Variation vor dem Entwurf prüfen, nicht danach
 
 - Archiv der Creatorin auf Format **und Pointe** prüfen. Beispiel: „one tiny clasp holding these two together“ wiederholte LIN-002 („barely holding this look together“).

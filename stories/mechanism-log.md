@@ -60,6 +60,7 @@ Pflicht vor jeder neuen Story: Die letzten **3 Storys derselben Creatorin** prü
 | Story | Mechanik | Format |
 |---|---|---|
 | JEN-012 Upload 77/78 (Reuse): Nahaufnahme von unten, grüner Slip, oben ohne – `wanna watch me use my fingers for u? 😏` (freigegeben, Nutzer: „die kürzere Version“) | REVEAL | Q-Sticker |
+| Upload 77/78, Endprüfung gegen JEN-012 (alle nicht gewählt): `wanna watch me use my fingers this close to u?` (Nutzer: „close to u ist unnötig, bringt nichts“) · `wanna watch my fingers pull these panties aside for u?` · `wanna watch my fingers go under these panties?` · `panties aside, my fingers inside... wanna watch?` | REVEAL | Q-Sticker |
 | Upload 77/78 (Reuse): Nahaufnahme von unten, grüner Slip, oben ohne – `wanna watch me pull my panties aside and use my fingers for u? 😏` (nicht gewählt, zu lang; Nutzer: „sowas wie use my fingers dazu“; vorher `…aside just for u?`; Nutzer: „fragen, ob er das sehen möchte“, „für dich extra“; `…and pretend my fingers are urs` gestrichen: „irgendwie unnötig“) | REVEAL | Q-Sticker |
 | Upload 77/78 (Reuse): Nahaufnahme von unten, grüner Slip, oben ohne – `should i pull my panties aside just for u? 😏` (Alternative; Nutzer-Formulierung „für dich extra“; „dm me“ gestrichen: „hört sich sehr kacke an“) | REVEAL | Q-Sticker |
 | Upload 77/78: `should i pull my panties aside and pretend my fingers are urs? 😏` (ersetzt durch Nutzer-Formulierung; Idee mit seinen Fingern bleibt für den Chatter) | FANTASIE/REVEAL | Q-Sticker |
