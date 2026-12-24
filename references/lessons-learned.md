@@ -408,6 +408,8 @@ Nutzer-Feedback (Originalwortlaut): „Leonie story direkter, sehr langweilig. L
 
 - Jenny Reuse (24.12.2026, alte Story `i know this is a very dirty question but would you rather eat it or finger it? 🙈`): Bei Reuse den Kern der alten Story prüfen und nur das Schwache tauschen. Stark war die Wahl mit zwei heißen Handlungen; schwach waren der lange Vorlauf, das unpersönliche `it` und dass keine Option auf das Video zeigt. Regel (alle Models): Bei einer Wahl führt mindestens eine Option wörtlich zum vorhandenen PPV (`… or watch me finger myself?`).
 
+- Jenny Close-up (Nutzer, 24.12.2026: „Trigger ist sehr gut da, aber sehr zu direkt, es wird wenig mit seiner Fantasie gespielt“ zu `…finger myself for u?`; „du änderst jedes Mal deine Meinung“): (1) Trigger und Fantasie verbinden, indem **er** in ihrer Handlung vorkommt: `pretend my fingers are urs` statt `finger myself`. Sie macht es, das Video passt, in seinem Kopf ist es seine Hand. (2) Nicht nach jeder Rückfrage eine neue Favoritin nennen – eine Empfehlung mit Gründen abgeben und dabei bleiben, bis der Nutzer sie ablehnt.
+
 ## 4. Variation vor dem Entwurf prüfen, nicht danach
 
 - Archiv der Creatorin auf Format **und Pointe** prüfen. Beispiel: „one tiny clasp holding these two together“ wiederholte LIN-002 („barely holding this look together“).
